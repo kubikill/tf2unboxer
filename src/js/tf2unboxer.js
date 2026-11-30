@@ -61,6 +61,17 @@ import {
 import {
     LZString
 } from "./lz-string.js";
+import {
+    initCrateTfCatalog,
+    isOnCrateTf
+} from "./cratetf-catalog.js";
+import {
+    initTooltips,
+    bonusTooltipAttrs
+} from "./tooltip.js";
+
+initTooltips();
+initCrateTfCatalog(updateCrateTfButtons);
 
 // Function for reporting errors to analytics
 let errorTimeout = false;
@@ -248,7 +259,8 @@ const DOM = {
         bonusItemContainer: document.eId("lootbonusitemcontainer"),
         steamMarketBtn: document.eId("lootsteammarketbtn"),
         bptfBtn: document.eId("lootbptfbtn"),
-        mptfBtn: document.eId("lootmptfbtn")
+        mptfBtn: document.eId("lootmptfbtn"),
+        crateTfBtn: document.eId("lootcratetfbtn")
     }
 }
 
@@ -714,7 +726,7 @@ function updateUnusualStats(array, upd) {
     <div class="statsunusualsbottom">
     ${effectText}
     <div class="statsunusualsmarketbtns">
-    <a class="btn tooltiptop" data-tooltip="${getString("ui", 197)}" data-tooltipstring="197" target="_blank" rel="noopener" href="${steamMarketUrl}"><i class="icon-steam"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+    <a class="btn tooltiptop" data-tooltip="${getString("ui", 197)}" data-tooltipstring="197" target="_blank" rel="noopener" href="${steamMarketUrl}"><i class="icon-steam"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
     </div>
     </div>
     </div>`;
@@ -821,7 +833,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${item.n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    <a class="btn tooltiptop" data-tooltip="${getString("ui", 197)}" data-tooltipstring="197" target="_blank" rel="noopener" href="${steamMarketUrl}"><i class="icon-steam"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    <a class="btn tooltiptop" data-tooltip="${getString("ui", 197)}" data-tooltipstring="197" target="_blank" rel="noopener" href="${steamMarketUrl}"><i class="icon-steam"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`
@@ -899,7 +911,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${saveObject.crates[crate][index].n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`
@@ -949,7 +961,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${saveObject.crates[crate][index].n + saveObject.crates[crate][index].q} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`
@@ -1036,7 +1048,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${saveObject.crates[crate][index].n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`;
@@ -1061,7 +1073,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${specKit.n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`;
@@ -1087,7 +1099,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${proKit.n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`;
@@ -1115,7 +1127,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                 <div class="cratedetailsitembottom">
                 <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${saveObject.crates[crate][bonusItemIndex].n} ${getString("ui", 54)}</p>
                 <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                 </div>`;
@@ -1148,7 +1160,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${saveObject.crates[crate][bonusItemIndex].n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`;
@@ -1173,7 +1185,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${specKit.n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`;
@@ -1199,7 +1211,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${proKit.n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`;
@@ -1225,7 +1237,7 @@ function generateCrateDetails(crate, el, saveObj, bonus) {
                     <div class="cratedetailsitembottom">
                     <p class="cratedetailsitemunboxed">${getString("ui", 53)} ${saveObject.crates[crate][bonusItemIndex].n} ${getString("ui", 54)}</p>
                     <div class="cratedetailsitemmarketbtns">
-                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>
+                    ${steamMarketUrl}<a class="btn tooltiptop" data-tooltip="${getString("ui", 198)}" data-tooltipstring="198" target="_blank" rel="noopener" href="${backpackUrl}"><i class="icon-backpacktf"></i></a><a class="btn tooltiptop" data-tooltip="${getString("ui", 199)}" data-tooltipstring="199" target="_blank" rel="noopener" href="${marketplaceUrl}"><i class="icon-marketplacetf"></i></a>${generateCrateTfButton(urlOptions)}
                     </div>
                     </div>
                     </div>`;
@@ -1715,7 +1727,7 @@ function crateHasRandomStranges(crate) {
     return result;
 }
 
-/* Generate Steam Market / backpack.tf / marketplace.tf URLs for items
+/* Generate Steam Market / backpack.tf / crate.tf URLs for items
 Parameters:
 
 item - item id
@@ -1874,7 +1886,7 @@ function generateBackpackTfUrl(arg) {
 
 // schema1 / quality / effect / uncraftable / kitlevel / kititem / wear / schema2
 
-function generateSKU(arg, delimiter = ";") {
+function generateSKU(arg) {
     let itemId;
     if (arg.quality == "strangifier") {
         itemId = getSchema2("item", arg.item);
@@ -1928,17 +1940,17 @@ function generateSKU(arg, delimiter = ";") {
 
     let effect = "";
     if (arg.effect != undefined) {
-        effect = `u${getSchema("effect", arg.effect)}${delimiter}`;
+        effect = `u${getSchema("effect", arg.effect)};`;
     }
 
     let wear = "";
     if (arg.wear && arg.wear != 0) {
-        wear = `w${arg.wear}${delimiter}`;
+        wear = `w${arg.wear};`;
     }
 
     let extraQuality = "";
     if ([5, 13, 15].includes(quality) && arg.quality.includes("strange")) {
-        extraQuality = `strange${delimiter}`;
+        extraQuality = `strange;`;
     }
 
     let craftable = "";
@@ -1947,7 +1959,7 @@ function generateSKU(arg, delimiter = ";") {
         arg.kit || 
         arg.item == 770
     ) {
-        craftable = `uncraftable${delimiter}`;
+        craftable = `uncraftable;`;
     }
 
     let kitLevel = "";
@@ -1955,7 +1967,7 @@ function generateSKU(arg, delimiter = ";") {
         case 1:
         case 2:
         case 3:
-            kitLevel = `kt-${arg.kit}${delimiter}`;
+            kitLevel = `kt-${arg.kit};`;
             break;
     }
 
@@ -1978,12 +1990,12 @@ function generateSKU(arg, delimiter = ";") {
 
     let series = "";
     if (arg.series) {
-        series = `c${arg.series}${delimiter}`;
+        series = `c${arg.series};`;
     }
 
-    let sku = `${itemId}${delimiter}${quality}${delimiter}${effect}${craftable}${wear}${wpId}${extraQuality}${kitLevel}${kitItem}${series}`;
+    let sku = `${itemId};${quality};${effect}${craftable}${wear}${wpId}${extraQuality}${kitLevel}${kitItem}${series}`;
 
-    if (sku[sku.length - 1] == delimiter) {
+    if (sku[sku.length - 1] == ";") {
         sku = sku.slice(0, -1);
     }
 
@@ -1995,7 +2007,46 @@ function generateMarketplaceTfUrl(arg) {
 }
 
 function generateCrateTfUrl(arg) {
-    return encodeURI(`https://crate.tf/item/${generateSKU(arg, '-')}?r=unboxer&utm_source=unboxer.tf`);
+    return crateTfUrl(generateSKU(arg));
+}
+
+function crateTfUrl(sku) {
+    return encodeURI(`https://crate.tf/item/${sku.replaceAll(";", "-")}?r=unboxer&utm_source=unboxer.tf`);
+}
+
+const crateTfUncraftableFallbackItems = [
+    767, // Tour of Duty Ticket
+    768, // Backpack Expander
+    972 // The Festivizer
+];
+
+function getCrateTfSkus(arg) {
+    const skus = [generateSKU(arg)];
+    if (crateTfUncraftableFallbackItems.includes(arg.item)) {
+        skus.push(generateSKU({ ...arg, uncraftable: true }));
+    }
+    return skus;
+}
+
+function generateCrateTfButton(arg) {
+    const skus = getCrateTfSkus(arg);
+    const listedSku = skus.find(isOnCrateTf);
+    return `<a class="btn tooltiptop cratetfbtn${listedSku ? "" : " btndisabled"}" data-tooltip="${getString("ui", 227)}" data-tooltipstring="227" target="_blank" rel="noopener" data-skus="${skus.join(" ")}"${listedSku ? ` href="${crateTfUrl(listedSku)}"` : ""}><i class="icon-cratetf"></i></a>`;
+}
+
+function setCrateTfButtonState(btn) {
+    const listedSku = (btn.dataset.skus || "").split(" ").find(isOnCrateTf);
+    if (listedSku) {
+        btn.href = crateTfUrl(listedSku);
+        btn.classList.remove("btndisabled");
+    } else {
+        btn.removeAttribute("href");
+        btn.classList.add("btndisabled");
+    }
+}
+
+function updateCrateTfButtons() {
+    document.querySelectorAll("a.cratetfbtn").forEach(setCrateTfButtonState);
 }
 
 function availableOnCrateTf(arg) {
@@ -2757,9 +2808,8 @@ function beginUnbox() { // This function handles the unbox countdown and shows t
                 let bonusHTML = "";
                 for (let bonusItem of unboxResult.bonus) {
                     if (bonusItem.taunt != undefined) {
-                        bonusHTML += `<div class="unusual"><img src="./images/item/${getImg("item", bonusItem.id)}">
+                        bonusHTML += `<div class="unusual" ${bonusTooltipAttrs(getString("item", bonusItem.id).replace("#ITEM#", getString("item", bonusItem.taunt)), "colorunusual")}><img src="./images/item/${getImg("item", bonusItem.id)}">
                     <img class="unusualifierimg" src="./images/item/${getImg("item", bonusItem.taunt)}">
-                <div class="bonustooltip colorunusual">${getString("item", bonusItem.id).replace("#ITEM#", getString("item", bonusItem.taunt))}</div>
                 </div>`;
                     } else if (bonusItem.killstreak != undefined) {
                         let killstreakImg;
@@ -2775,40 +2825,21 @@ function beginUnbox() { // This function handles the unbox countdown and shows t
                             itemName = getString("item", 764);
                         }
                         itemName = itemName.replace("#ITEM#", getString("item", bonusItem.id)).replace('The ', '');
-                        bonusHTML += `<div><img src="./images/item/${killstreakImg}">
+                        bonusHTML += `<div ${bonusTooltipAttrs(itemName)}><img src="./images/item/${killstreakImg}">
                     <img class="kitimg" src="./images/item/${getImg("item", bonusItem.id)}">
-                <div class="bonustooltip">${itemName}</div>
                 </div>`;
                     } else if (bonusItem.quality === 12) {
-                        bonusHTML += `<div><img src="./images/item/${getImg("item", 452)}">
+                        bonusHTML += `<div ${bonusTooltipAttrs(getString("item", 452).replace("#ITEM#", getString("item", bonusItem.id)).replace('The ', ''))}><img src="./images/item/${getImg("item", 452)}">
                     <img class="kitimg" src="./images/item/${getImg("item", bonusItem.id)}">
-                <div class="bonustooltip">${getString("item", 452).replace("#ITEM#", getString("item", bonusItem.id)).replace('The ', '')}</div>
                 </div>`;
                     } else {
-                        bonusHTML += `<div><img src="./images/item/${getImg("item", bonusItem.id)}">
-                <div class="bonustooltip">${getString("item", bonusItem.id)}</div>
+                        bonusHTML += `<div ${bonusTooltipAttrs(getString("item", bonusItem.id))}><img src="./images/item/${getImg("item", bonusItem.id)}">
                 </div>`;
                     }
 
                 };
                 DOM.results.bonusItemContainer.classList.add(`i${unboxResult.bonus.length}`);
                 DOM.results.bonusItemContainer.innerHTML = bonusHTML;
-                document.querySelectorAll(".bonustooltip").forEach(el => {
-                    ["pointerover", "click"].forEach(evt => {
-                        el.parentNode.addEventListener(evt, () => {
-                            let tooltipPos = el.getBoundingClientRect();
-                            if (tooltipPos.x < 0 || (tooltipPos.x + el.clientWidth) > window.innerWidth) {
-                                el.style.whiteSpace = "initial";
-                            } else {
-                                el.style.whiteSpace = "nowrap";
-                                tooltipPos = el.getBoundingClientRect();
-                                if (tooltipPos.x < 0 || tooltipPos.x + el.clientWidth > window.innerWidth) {
-                                    el.style.whiteSpace = "initial";
-                                }
-                            }
-                        })
-                    });
-                })
             } else {
                 DOM.results.bonusItemContainer.innerHTML = `<span id="lootbonusnone">${getString("ui", 145)}</span>`;
             }
@@ -2852,6 +2883,8 @@ function beginUnbox() { // This function handles the unbox countdown and shows t
 
         DOM.results.bptfBtn.href = generateBackpackTfUrl(urlOptions);
         DOM.results.mptfBtn.href = generateMarketplaceTfUrl(urlOptions);
+        DOM.results.crateTfBtn.dataset.skus = getCrateTfSkus(urlOptions).join(" ");
+        setCrateTfButtonState(DOM.results.crateTfBtn);
 
         if (save.options.forceUnusual || save.options.forceUnusualifier || save.options.forceStrange || save.options.forceGrade || save.options.forceProKit || save.options.forceBonusItem) {
             DOM.results.statsContainer.style.display = "none";

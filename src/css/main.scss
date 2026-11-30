@@ -132,6 +132,7 @@ nav {
     overflow-y: auto;
     display: flex;
     flex-wrap: wrap;
+    border-bottom: 0.25vh solid #776b5f;
 
     >div {
         border-bottom: 0.25vh solid #776B5F;
@@ -145,7 +146,6 @@ nav {
 
         &:last-of-type {
             border-bottom: none;
-            flex-basis: 100%;
         }
 
         > {
@@ -361,64 +361,31 @@ nav {
 
 [data-tooltip] {
     position: relative;
+}
 
-    &::after {
-        content: attr(data-tooltip);
-        display: none;
-        position: absolute;
-        font-family: 'TF2 Build';
-        font-size: 2.5vh;
-        text-align: center;
-        border-radius: 0.5vh;
-        background-image: linear-gradient(to bottom, #534a42, #373128);
-        padding: 1vh 2vh;
-        color: #fbf1d7;
-        font-weight: normal;
-        white-space: nowrap;
-        pointer-events: none;
+.tooltipbox {
+    position: fixed;
+    z-index: 1000;
+    pointer-events: none;
+    font-family: 'TF2 Build';
+    font-size: 2.5vh;
+    line-height: 1.2;
+    text-align: center;
+    border-radius: 0.5vh;
+    background-image: linear-gradient(to bottom, #534a42, #373128);
+    padding: 1vh 2vh;
+    color: #fbf1d7;
+    font-weight: normal;
+    width: max-content;
+    max-width: min(45vh, calc(100vw - 16px));
+    overflow-wrap: break-word;
+}
 
-        /* Center button text horizontally and vertically */
-        align-items: center;
-        justify-content: center;
-        flex-direction: column;
-        z-index: 100;
-    }
-
-    &.tooltiptopleft::after {
-        bottom: 90%;
-        right: 90%;
-    }
-
-    &.tooltiptop::after {
-        bottom: 100%;
-        left: 50%;
-        transform: translateX(-50%);
-    }
-
-    &.tooltiptopright::after {
-        bottom: 90%;
-        left: 90%;
-    }
-
-    &.tooltipleft::after {
-        top: 50%;
-        right: 100%;
-        transform: translateY(-50%);
-    }
-
-    &.tooltipbottomleft::after {
-        top: 90%;
-        right: 90%;
-    }
-
-    &.tooltipbottomright::after {
-        top: 90%;
-        left: 90%;
-    }
-
-    &:hover::after {
-        display: flex;
-    }
+.tooltipbonus {
+    color: #FFD700;
+    font-size: 2.2vh;
+    line-height: 2.5vh;
+    padding: 1vh 4vh;
 }
 
 /* Button style */
@@ -695,8 +662,8 @@ a.btn {
     position: absolute;
     top: 10%;
     height: 80%;
-    left: 0;
-    width: 100%;
+    left: 5%;
+    width: 90%;
     overflow: auto;
 }
 
@@ -948,10 +915,6 @@ img {
         position: relative;
     }
 
-    [data-tooltip]::after {
-        min-width: 20vh;
-        white-space: normal;
-    }
 }
 
 #lootmarketbtns {
@@ -959,7 +922,7 @@ img {
     top: 40%;
     right: 0.5vh;
     transform: translateY(-50%);
-    z-index: 10;
+    z-index: 20;
 
     a {
         height: 6vh;
@@ -972,10 +935,6 @@ img {
         }
     }
 
-    [data-tooltip]::after {
-        min-width: 20vh;
-        white-space: normal;
-    }
 }
 
 #lootbonusitems {
@@ -1019,26 +978,6 @@ img {
     }
 }
 
-.bonustooltip {
-    display: none;
-    position: absolute;
-    bottom: 100%;
-    white-space: nowrap;
-    background-image: linear-gradient(to bottom, #534a42, #373128);
-    padding: 1vh 4vh;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 2.2vh;
-    line-height: 2.5vh;
-    border-radius: 0.5vh;
-    color: #FFD700;
-    z-index: 1;
-    max-width: 100vw;
-}
-
-#lootbonusitemcontainer div:hover .bonustooltip {
-    display: block;
-}
 
 #lootstatscontainer {
     display: flex;
@@ -1418,7 +1357,7 @@ div.visible {
                 justify-content: space-evenly;
 
                 a {
-                    width: 30%;
+                    width: 22%;
                     position: relative;
                     height: 4vh;
 
@@ -1427,10 +1366,6 @@ div.visible {
                     }
                 }
 
-                [data-tooltip]::after {
-                    min-width: 20vh;
-                    white-space: normal;
-                }
             }
         }
 
@@ -1507,7 +1442,7 @@ div.visible {
     justify-content: space-evenly;
 
     a {
-        width: 30%;
+        width: 22%;
         position: relative;
         height: 4vh;
 
@@ -1516,10 +1451,6 @@ div.visible {
         }
     }
 
-    [data-tooltip]::after {
-        min-width: 20vh;
-        white-space: normal;
-    }
 }
 
 #statscrates>div:hover,
@@ -1872,17 +1803,6 @@ div.visible {
         right: 5%;
     }
 
-    #lootbonusitemcontainer {
-        .bonustooltip {
-            min-width: 33vw;
-        }
-
-        &.i2 {
-            .bonustooltip {
-                min-width: 40vw;
-            }
-        }
-    }
 
     @media (max-aspect-ratio: 9 / 10) {
 
@@ -1920,62 +1840,7 @@ div.visible {
             }
         }
 
-        [data-tooltip] {
-            &.tooltipmobiletopleft::after {
-                top: initial;
-                right: initial;
-                bottom: 90%;
-                right: 90%;
-                transform: none;
-            }
 
-            &.tooltipmobiletopright::after {
-                top: initial;
-                right: initial;
-                bottom: 90%;
-                left: 90%;
-                transform: none;
-            }
-
-            &.tooltipmobiletop::after {
-                top: initial;
-                right: initial;
-                bottom: 100%;
-                left: 50%;
-                transform: translateX(-50%);
-            }
-
-            &.tooltipmobileleft::after {
-                top: 50%;
-                right: 100%;
-                transform: translateY(-50%);
-            }
-
-            &.tooltipmobileright::after {
-                top: 50%;
-                left: 100%;
-                right: initial;
-                transform: translateY(-50%);
-            }
-
-            &.tooltipmobilebottomleft::after {
-                top: 90%;
-                right: 90%;
-            }
-
-            &.tooltipmobilebottomright::after {
-                top: 90%;
-                left: 90%;
-            }
-        }
-
-        .gridactive [data-tooltip].tooltipmobilegridtop::after {
-            top: initial;
-            right: initial;
-            bottom: 100%;
-            left: 50%;
-            transform: translateX(-50%);
-        }
 
         #cratemarketbtns {
             bottom: 8.5%;
@@ -2137,6 +2002,13 @@ div.visible {
 }
 
 @media (orientation: landscape) {
+    #optionsscreen section {
+        >div {
+            &:nth-last-of-type(2) {
+                border-bottom: none;
+            }
+        }
+    }
     #lootstatscontainer>div {
         flex-basis: 50%;
     }
@@ -2312,13 +2184,6 @@ div.visible {
             left: 50%;
             height: 17% !important;
             transform: translateX(-68%);
-        }
-    }
-
-    @media (min-aspect-ratio: 14 / 9) {
-        #optionsscreen {
-            width: 155vh;
-            margin: 0 auto;
         }
     }
 }
