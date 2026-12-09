@@ -49,6 +49,7 @@ import {
     hw25FX,
     xmas25FX,
     hw26FX,
+    xmas26FX,
 } from "./crate.js";
 
 import {
@@ -411,6 +412,9 @@ function unbox() { // This function handles the unboxing itself: which item is u
                         break;
                     case "xmas25":
                         effectsArray = xmas25FX;
+                        break;
+                    case "xmas26":
+                        effectsArray = xmas26FX;
                         break;
                     case "summer23":
                         effectsArray = summer23FX;

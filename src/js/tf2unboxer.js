@@ -43,6 +43,7 @@ import {
     hw25FX,
     xmas25FX,
     hw26FX,
+    xmas26FX,
 } from "./crate.js";
 
 import {
@@ -92,21 +93,23 @@ function generateRandomString() {
     return string;
 }
 
-// Detect WebP support
-let imageSupport = ".webp";
-let webpTest = new Image();
-webpTest.onload = function () {
-    if (webpTest.height != 2) {
-        imageSupport = ".png";
-        console.log("WebP is unsupported - failed image height check");
-    }
-};
-webpTest.onerror = function () {
+// Detect AVIF support
+let imageSupport = ".avif";
+let avifTest = new Image();
+function avifUnsupported(reason) {
     imageSupport = ".png";
     DOM.main.img.src = "./images/crate/" + getImg("crate", currentCrateObj.id);
-    console.log("WebP is unsupported - failed to load image");
+    console.log(`AVIF is unsupported - ${reason}`);
+}
+avifTest.onload = function () {
+    if (avifTest.height != 2) {
+        avifUnsupported("failed image height check");
+    }
 };
-webpTest.src = 'data:image/webp;base64,UklGRi4AAABXRUJQVlA4TCEAAAAvAUAAEB8wAiMwAgSSNtse/cXjxyCCmrYNWPwmHRH9jwMA';
+avifTest.onerror = function () {
+    avifUnsupported("failed to load image");
+};
+avifTest.src = 'data:image/avif;base64,AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAADrbWV0YQAAAAAAAAAhaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAAAAAAAOcGl0bQAAAAAAAQAAAB5pbG9jAAAAAEQAAAEAAQAAAAEAAAETAAAAFAAAAChpaW5mAAAAAAABAAAAGmluZmUCAAAAAAEAAGF2MDFDb2xvcgAAAABqaXBycAAAAEtpcGNvAAAAFGlzcGUAAAAAAAAAAQAAAAIAAAAQcGl4aQAAAAADCAgIAAAADGF2MUOBAAwAAAAAE2NvbHJuY2x4AAEADQAGgAAAABdpcG1hAAAAAAAAAAEAAQQBAoMEAAAAHG1kYXQSAAoFGAAeRCAyCR/wAABAAACvsA==';
 
 // DOM elements
 HTMLDocument.prototype.eId = document.getElementById; // Use document.eID() as a shorthand for document.eId()
@@ -1680,6 +1683,9 @@ function generateEffectList() {
             case "xmas25":
                 effectsArray = xmas25FX;
                 break;
+            case "xmas26":
+                effectsArray = xmas26FX;
+                break;
             case "summer23":
                 effectsArray = summer23FX;
                 break;
@@ -2380,6 +2386,9 @@ function unbox() { // This function handles the unboxing itself: which item is u
                     break;
                 case "xmas25":
                     effectsArray = xmas25FX;
+                    break;
+                case "xmas26":
+                    effectsArray = xmas26FX;
                     break;
                 case "summer23":
                     effectsArray = summer23FX;

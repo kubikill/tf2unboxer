@@ -2748,4 +2748,15 @@ rus: '<span class="colormercenary">Наемника</span> предметов о
         eng: "We partner with:",
         pol: "Współpracujemy z:",
     },
+    231: {
+        eng: "Smissmas 2026",
+        rus: "Смиссмас 2026",
+        pol: "Śnięta 2026",
+        sch: "圣诞节 2026",
+        bra: "Natal de 2026",
+        cze: "Vánoce 2026",
+        hun: "Galácsony 2026",
+        rom: "Craciun 2026",
+		swe: "Smissmas 2026"
+    },
 }

@@ -1,16 +1,19 @@
 {
   "name": "tf2unboxer",
-  "version": "2.20.0",
+  "version": "2.21.0",
   "description": "A Team Fortress 2 crate/case simulator.",
   "source": [
     "/src/index.html",
     "src/404.html"
   ],
-  "browserslist": "> 0.5%, last 2 versions, Firefox ESR, not dead, Safari >=15, iOS >=15",
+  "browserslist": "> 0.5%, last 2 versions, Firefox ESR, not dead, Safari >=16.1, iOS >=16",
   "scripts": {
     "start": "SENTRY_RELEASE=unboxertf@$npm_package_version parcel --no-source-maps",
     "build": "SENTRY_RELEASE=unboxertf@$npm_package_version parcel build",
-    "build:release": "npm run build && sentry-cli sourcemaps inject dist && sentry-cli --url https://gt.kubikill.dev/ sourcemaps upload --release unboxertf@$npm_package_version dist"
+    "build:release": "npm run build && sentry-cli sourcemaps inject dist && sentry-cli --url https://gt.kubikill.dev/ sourcemaps upload --release unboxertf@$npm_package_version dist",
+    "update-data": "node tools/update-data.js",
+    "extract-images": "node tools/extract-images.js",
+    "convert-images": "node tools/convert-images.js"
   },
   "type": "module",
   "repository": {

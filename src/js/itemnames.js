@@ -2445,10 +2445,10 @@ export let dataItems = {
         rus: "Убер-пила",
         pol: "Überpiła",
         sch: "过载充能锯",
-        fre: "L'Überscie",
+        fre: "L'Über-scie",
         bra: "A Überserra",
         schema: 37,
-        hun: "Az Agyonfűrész",
+        hun: "Agyonfűrész",
         swe: "Übersågen"
     },
     206: {
@@ -10725,7 +10725,7 @@ export let dataItems = {
         bra: "O Urso Barbudo",
         schema: 30482,
         hun: "A Borotválatlan Medve",
-        swe: "Den Orakade Björnen"
+        swe: "Den orakade björnen"
     },
     897: {
         img: "pocket_heavy",
@@ -15597,7 +15597,7 @@ export let dataItems = {
     },
     1296: {
         img: "damascus_and_mahogany_war_paint",
-        eng: "Damascus & Mahogany War Paint",
+        eng: "Damascus and Mahogany War Paint",
         rus: "\"Сталь и дерево\" Боевая краска",
         pol: "Stal damasceńska i mahoń Barwy wojenne",
         sch: "大马士革 战绘",
@@ -16313,7 +16313,7 @@ export let dataItems = {
         fre: "Casque de batteur",
         bra: "Capacete do Rebatedor",
         schema: 52,
-        hun: "Baseball-sisak",
+        hun: "Baseballsisak",
         swe: "Slagmanshjälm"
     },
     1355: {
@@ -17998,7 +17998,7 @@ export let dataItems = {
         img: "teufort_tooth_kicker",
         eng: "Teufort Tooth Kicker",
         rus: "Туфортский зуболом",
-        pol: "Teufordzkie kopacze trzonowców",
+        pol: "Teuforckie kopacze trzonowców",
         sch: "双城碎齿者",
         fre: "Le botteur de dents de Teufort",
         bra: "O Tira Dentes de Teufort",
@@ -20500,7 +20500,7 @@ export let dataItems = {
         eng: "Taunt: Time Out Therapy",
         rus: "Насмешка: Целебный перерыв",
         schema: 31154,
-        pol: "Drwina: Teufordzki terapeuta",
+        pol: "Drwina: Teuforcki terapeuta",
         bra: "Provocação: Pausa Fora de Hora",
         hun: "Beszólás: Pihentető terápia",
         fre: "Raillerie : Une pause bien méritée",
@@ -21090,18 +21090,19 @@ export let dataItems = {
     },
     1750: {
         img: "sarsparilla_sprayed_war_paint",
-        eng: "Sarsparilla Sprayed War Paint",
+        eng: "Sarsaparilla Sprayed War Paint",
         rus: "\"Газированное граффити\" Боевая краска",
         schema: 17284,
         pol: "Śmiechu warte Barwy wojenne",
         hun: "Sarsaparilla-mintás Harci festés",
         swe: "Sarsaparillasprejad Krigsfärg",
         bra: "| Salsaparrilhado | Tinta de Guerra",
-        fre: "Salsepareille Peinture de guerre"
+        fre: "Salsepareille Peinture de guerre",
+        sch: "沙士喷洒 战绘"
     },
     1751: {
         img: "kiln_conquer_war_paint",
-        eng: "Kiln & Conquer War Paint",
+        eng: "Kiln and Conquer War Paint",
         rus: "\"Печные муки\" Боевая краска",
         schema: 17296,
         pol: "Palić i podbijać Barwy wojenne",
@@ -24319,15 +24320,8 @@ export let dataItems = {
         schema: 31487
     },
     2023: {
-        img: "contaminated_carryall",
-        eng: "Contaminated Carryall",
-        rus: "Радиоактивный ранец",
-        pol: "Skażona sakwa",
-        sch: "核污染背包",
-        bra: "Carga Contaminada",
-        fre: "Fourretout contaminé",
-        hun: "Szennyezett Tatyó",
-        swe: "Radioaktiv ryggsäck"
+        img: "DUMMY",
+        eng: "DUMMY"
     },
     2024: {
         img: "mannhattan_protect",
@@ -25959,7 +25953,7 @@ export let dataItems = {
         rus: "Ночной наездник",
         pol: "Nocny jeździec",
         bra: "Cavaleiros da Noite",
-        fre: "Cavaliers de la nuit",
+        fre: "Le Cavalier seul",
         swe: "Nattryttare"
     },
     2163: {
@@ -25971,7 +25965,7 @@ export let dataItems = {
         rus: "Азартный стрелок",
         pol: "Strzelny spekulant",
         bra: "O Faroeste do Extremo Leste",
-        fre: "Veste d'élite",
+        fre: "La Fine gâchette",
         swe: "Långskott"
     },
     2164: {
@@ -26091,7 +26085,7 @@ export let dataItems = {
         rus: "Красавчик в законе",
         pol: "Przystojny patrolowiec",
         bra: "Patrulheiro Bonitão",
-        fre: "Garde bon chic bon genre",
+        fre: "Ranger à tomber",
         swe: "Råbarkad ranger"
     },
     2174: {
@@ -26373,141 +26367,467 @@ export let dataItems = {
     2197: {
         img: "twain_tassets",
         eng: "Twain Tassets",
-        schema: 31657
+        schema: 31657,
+        pol: "Twarda taszka",
+        sch: "双边护腿甲",
+        bra: "Calças do Rei da Cura",
+        fre: "Les Tassettes du clerc",
+        hun: "Combos Combvért",
+        swe: "Livsbevarande lårpansar",
+        rus: "Тассеты от Твена"
     },
     2198: {
         img: "bounty_hunters_brim",
         eng: "Bounty Hunter's Brim",
-        schema: 31653
+        schema: 31653,
+        pol: "Zdobina zdobywcy",
+        sch: "赏金猎人的宽檐帽",
+        bra: "Chapéu do Caçador de Recompensas",
+        fre: "Le Bord du Chasseur de Primes",
+        hun: "Fejvadászkarima",
+        swe: "Prisjägarens brätte",
+        rus: "Широкополый головорез"
     },
     2199: {
         img: "grenadiers_goggles",
         eng: "Grenadier's Goggles",
-        schema: 31651
+        schema: 31651,
+        pol: "Gogle grenadiera",
+        sch: "‌掷弹兵的目镜",
+        bra: "Proteção Contra Explosão",
+        fre: "Les Lunettes du grenadier",
+        hun: "Gránátos-szemüveg ",
+        swe: "Grenadjärens skyddsglasögon",
+        rus: "Гренадерские очки"
     },
     2200: {
         img: "batters_jersey",
         eng: "Batter's Jersey",
-        schema: 31650
+        schema: 31650,
+        pol: "Bluza bejsbolowca",
+        sch: "击球手的队服",
+        bra: "Uniforme do Rebatedor",
+        fre: "Le Maillot de batteur",
+        hun: "Baseballmez",
+        swe: "Slagmanströja",
+        rus: "Отбойное джерси"
     },
     2201: {
         img: "rough_rider",
         eng: "Rough Rider",
-        schema: 31648
+        schema: 31648,
+        pol: "Jurny jeździec",
+        sch: "狂野骑手",
+        bra: "Motoqueiro Durão",
+        fre: "Le Coureur de brousse",
+        hun: "Durva Lovas",
+        swe: "Orädd riddare",
+        rus: "Суровый седок"
     },
     2202: {
         img: "vances_vest",
         eng: "Vance's Vest",
-        schema: 31645
+        schema: 31645,
+        pol: "Swojski serdak",
+        sch: "凡斯的马甲",
+        bra: "Vestimenta do Vance",
+        fre: "Le Gilet de Vance",
+        hun: "Vance Mellénye",
+        swe: "Vances väst",
+        rus: "Жилетка Илая"
     },
     2203: {
         img: "two_faced_terror",
         eng: "Two Faced Terror",
-        schema: 31643
+        schema: 31643,
+        pol: "Dwulicowy terror",
+        sch: "双面邪物",
+        bra: "Terror Duas-Caras",
+        fre: "La Terreur au Doubles Trognes",
+        hun: "Kétarcú Rettenet",
+        swe: "Tudelad terror",
+        rus: "Половинный погорелец"
     },
     2204: {
         img: "high_caliber_earner",
         eng: "High Caliber Earner",
-        schema: 31640
+        schema: 31640,
+        pol: "Gracz wielkiego kalibru",
+        sch: "大口径收益人",
+        bra: "Ganhador de Alto Calibre",
+        fre: "Le Lucre de gros calibre",
+        hun: "Nagy Kaliberű Játékos",
+        swe: "Grovkalibrig bluffare",
+        rus: "Картёжник крупного калибра"
     },
     2205: {
         img: "mined_mind",
         eng: "Mined Mind",
-        schema: 31638
+        schema: 31638,
+        pol: "Górniczy geniusz",
+        sch: "掘尽脑汁",
+        bra: "Mente Minerada",
+        fre: "Le Filon cérébral",
+        hun: "Kiaknázott Elme",
+        swe: "Skallbrytning",
+        rus: "Самокопание"
     },
     2206: {
         img: "skeleton_crew",
         eng: "Skeleton Crew",
-        schema: 31635
+        schema: 31635,
+        pol: "Szkieletowa szajka",
+        sch: "骷髅帮",
+        bra: "Equipe Esquelética",
+        fre: "Côtes osseuses",
+        hun: "Csontos Csapat",
+        swe: "Skelettgänget",
+        rus: "Костяк команды"
     },
     2207: {
         img: "bone_chiller",
         eng: "Bone Chiller",
-        schema: 31636
+        schema: 31636,
+        pol: "Skostniała szczęka",
+        sch: "彻骨面罩",
+        bra: "Cara de Caveira",
+        fre: "Le Maxillaire d'enfer",
+        hun: "Csontdermesztő",
+        swe: "Dödskalleansikte",
+        rus: "Стылые кости"
     },
     2208: {
         img: "showdown_slacks",
         eng: "Showdown Slacks",
-        schema: 31641
+        schema: 31641,
+        pol: "Pokerowe portki",
+        sch: "摊牌者的长裤",
+        bra: "Pantalonas de Pôquer",
+        fre: "Le Pantalon de tournoi",
+        hun: "Leszámoló Nadrág",
+        swe: "Duellbrallor",
+        rus: "Штаны шулера"
     },
     2209: {
         img: "clowning_cowl",
         eng: "Clowning Cowl",
-        schema: 31642
+        schema: 31642,
+        pol: "Kaptur klauna",
+        sch: "丑角的铃铛帽",
+        bra: "Palhaço Piromaníaco",
+        fre: "Le Bonnet à grelots",
+        hun: "Bohóckodó Csuklya",
+        swe: "Clownkåpa",
+        rus: "Клоунский капюшон"
     },
     2210: {
         img: "cogwork_cargos",
         eng: "Cogwork Cargos",
-        schema: 31646
+        schema: 31646,
+        pol: "Niepełnosprawne nogawki",
+        sch: "发条义肢",
+        bra: "Prótese da Hipótese",
+        fre: "L'Unijambiste mécanique",
+        hun: "Fogaskerekes Zsebesnadrág",
+        swe: "Skrotprotes",
+        rus: "Протезные портки"
     },
     2211: {
         img: "hell_bent_leather",
         eng: "Hell-Bent Leather",
-        schema: 31649
+        schema: 31649,
+        pol: "Ramoneska rozgrzeszenia",
+        sch: "飞驰者的皮夹克",
+        bra: "Couro Infernal",
+        fre: "La Veste Infernale",
+        hun: "Pokoli Bőrmellény",
+        swe: "Helvetsläder",
+        rus: "Криминальная кожанка"
     },
     2212: {
         img: "generals_greatcoat",
         eng: "General's Greatcoat",
-        schema: 31652
+        schema: 31652,
+        pol: "Szynel sierżanta sztabowego",
+        sch: "上将的军大衣",
+        bra: "Sobretudo do General",
+        fre: "La Capote du général",
+        hun: "Tábornoki Nagykabát",
+        swe: "Generalens kappa",
+        rus: "Генеральская шинель"
     },
     2213: {
         img: "desperado_disguise",
         eng: "Desperado Disguise",
-        schema: 31654
+        schema: 31654,
+        pol: "Derka desperata",
+        sch: "法外狂徒的斗篷",
+        bra: "Disfarce do Deserto",
+        fre: "Le Déguisement du despérado",
+        hun: "Desperado Álca",
+        swe: "Desperadoförklädnad",
+        rus: "Двуличный десперадо"
     },
     2214: {
         img: "crown_of_the_ye_olde_kingdom",
         eng: "Crown of the Ye Olde Kingdom",
-        schema: 31655
+        schema: 31655,
+        pol: "Korona kiedyśniejszego królestwa",
+        sch: "古国之冕",
+        bra: "Coroa do Rei da Cura",
+        fre: "La Couronne du royaume d'antan",
+        hun: "A Régmúlt Királyság Koronája",
+        swe: "Kronan från det forna kungariket",
+        rus: "Корона старейшего королевства"
     },
     2215: {
         img: "the_damage_dealer",
         eng: "The Damage Dealer",
-        schema: 31639
+        schema: 31639,
+        pol: "Rozdający ciosy",
+        sch: "伤害经销商",
+        bra: "Truco do Bruto",
+        fre: "Le Croupier roublard",
+        hun: "Sebzésosztó",
+        swe: "Skadeutdelare",
+        rus: "Козырной крупье"
     },
     2216: {
         img: "scaled_surcoat",
         eng: "Scaled Surcoat",
-        schema: 31656
+        schema: 31656,
+        pol: "Ciężkozbrojny ciuch cyrulika",
+        sch: "鳞甲罩袍",
+        bra: "Couraça do Rei da Cura",
+        fre: "Le Haubergeron du clerc",
+        hun: "Pikkelyes Kabát",
+        swe: "Fjällpansrad vapenrock",
+        rus: "Кольчуга костоправа"
     },
     2217: {
         img: "wayward_wrap",
         eng: "Wayward Wrap",
-        schema: 31647
+        schema: 31647,
+        pol: "Samotnicze spowicie",
+        sch: "不羁者的披肩",
+        bra: "Xale do Vale",
+        fre: "Châle du maquisard",
+        hun: "Vándorponcsó",
+        swe: "Vagabondsjal",
+        rus: "Вуаль вольника"
     },
     2218: {
         img: "gunpowder_grin",
         eng: "Gunpowder Grin",
-        schema: 31644
+        schema: 31644,
+        pol: "Prochowy półuśmiech",
+        sch: "火药味的嗤笑",
+        bra: "Sorriso do Físico",
+        fre: "Le Sourire de soufre",
+        hun: "Puskaporos Vigyor",
+        swe: "Krutflin",
+        rus: "Пороховой прикид"
     },
     2219: {
         img: "royal_remains",
         eng: "Royal Remains",
-        schema: 31637
+        schema: 31637,
+        pol: "Królewskie kości",
+        sch: "先王遗骨",
+        bra: "Restos Reais",
+        fre: "Dépouilles royales",
+        hun: "Királyi Maradványok",
+        swe: "Kungliga kvarlevor",
+        rus: "Вечный владыка"
     },
     2220: {
         img: "taunt_hippocratic_hypocrite",
         eng: "Taunt: Hippocratic Hypocrite",
-        schema: 31630
+        schema: 31630,
+        pol: "Drwina: Hipokratyczny hipokryta",
+        sch: "嘲讽：希波克拉底式伪善",
+        bra: "Provocação: Hipócrita Hipocrático",
+        fre: "Raillerie : Hypocrite hippocratique",
+        hun: "Beszólás: Hippokratészi képmutató",
+        swe: "Hån: Hippokratisk hycklare",
+        rus: "Насмешка: Врач дал, врач взял"
     },
     2221: {
         img: "taunt_showrunners_spirit",
         eng: "Taunt: Showrunner's Spirit",
-        schema: 31632
+        schema: 31632,
+        pol: "Drwina: Duch walki",
+        sch: "嘲讽：主人公的精气神",
+        bra: "Provocação: Bíceps de Boston",
+        fre: "Raillerie : Bête de scène",
+        hun: "Beszólás: Műsorvezetői szellem",
+        swe: "Hån: Skrytpellen",
+        rus: "Насмешка: Поза первенства"
     },
     2222: {
         img: "taunt_barrel_roll",
         eng: "Taunt: Barrel Roll",
-        schema: 31633
+        schema: 31633,
+        pol: "Drwina: Beczka śmiechu",
+        sch: "嘲讽：桶滚特技",
+        bra: "Provocação: TNTunô Barril",
+        fre: "Raillerie : Roule-tonneau",
+        hun: "Beszólás: Hordózás",
+        swe: "Hån: Tunnglödsrulle",
+        rus: "Насмешка: Бочковорот"
     },
     2223: {
         img: "taunt_one_eyed_punt",
         eng: "Taunt: One-Eyed Punt!",
-        schema: 31631
+        schema: 31631,
+        pol: "Drwina: Strzał w okienko!",
+        sch: "嘲讽：独眼射门！",
+        bra: "Provocação: De-GOOOL-ado",
+        fre: "Raillerie : Botté borgne",
+        hun: "Beszólás: Fél szemmel kapura",
+        swe: "Hån: Enögd punt!",
+        rus: "Насмешка: Подзатыльник"
     },
     2224: {
         img: "taunt_sear_you_later",
         eng: "Taunt: Sear You Later",
-        schema: 31634
+        schema: 31634,
+        pol: "Drwina: Gorące pozdrowienia",
+        sch: "嘲讽：不见不烧",
+        bra: "Provocação: Até Mais Arde",
+        fre: "Raillerie : Adieux ardents",
+        hun: "Beszólás: Viszláng később!",
+        swe: "Hån: Ha det hett!",
+        rus: "Насмешка: Пламенный привет"
+    },
+    2225: {
+        img: "quacks_rags",
+        eng: "Quack's Rags",
+        schema: 31682
+    },
+    2226: {
+        img: "snitchs_stitches",
+        eng: "Snitch's Stitches",
+        schema: 31681
+    },
+    2227: {
+        img: "bomber_commander",
+        eng: "Bomber Commander",
+        schema: 31679
+    },
+    2228: {
+        img: "patriots_legacy",
+        eng: "Patriots Legacy",
+        schema: 31678
+    },
+    2229: {
+        img: "gridiron_gunner",
+        eng: "Gridiron Gunner",
+        schema: 31675
+    },
+    2230: {
+        img: "tundra_trousers",
+        eng: "Tundra Trousers",
+        schema: 31674
+    },
+    2231: {
+        img: "snowstorm_scorcher",
+        eng: "Snowstorm Scorcher",
+        schema: 31668
+    },
+    2232: {
+        img: "lumberslacks",
+        eng: "Lumberslacks",
+        schema: 31667
+    },
+    2233: {
+        img: "level_two_insulation",
+        eng: "Level Two Insulation",
+        schema: 31665
+    },
+    2234: {
+        img: "jolly_jacket",
+        eng: "Jolly Jacket",
+        schema: 31662
+    },
+    2235: {
+        img: "the_butcher",
+        eng: "The Butcher",
+        schema: 31683
+    },
+    2236: {
+        img: "nimble_runagate",
+        eng: "Nimble Runagate",
+        schema: 31680
+    },
+    2237: {
+        img: "boston_blitz_kit",
+        eng: "Boston Blitz Kit",
+        schema: 31677
+    },
+    2238: {
+        img: "frosty_frontliner",
+        eng: "Frosty Frontliner",
+        schema: 31672
+    },
+    2239: {
+        img: "frostbiters",
+        eng: "Frostbiters",
+        schema: 31669
+    },
+    2240: {
+        img: "woodsman",
+        eng: "Woodsman",
+        schema: 31666
+    },
+    2241: {
+        img: "enginear_warmers",
+        eng: "Enginear Warmers",
+        schema: 31664
+    },
+    2242: {
+        img: "chimney_kickers",
+        eng: "Chimney Kickers",
+        schema: 31663
+    },
+    2243: {
+        img: "heartburn",
+        eng: "Heartburn",
+        schema: 31670
+    },
+    2244: {
+        img: "the_super_baller",
+        eng: "The Super Baller",
+        schema: 31676
+    },
+    2245: {
+        img: "permafrost_parka",
+        eng: "Permafrost Parka",
+        schema: 31673
+    },
+    2246: {
+        img: "knights_oath",
+        eng: "Knight's Oath",
+        schema: 31671
+    },
+    2247: {
+        img: "captain_kringle",
+        eng: "Captain Kringle",
+        schema: 31661
+    },
+    2248: {
+        img: "taunt_no_sweat",
+        eng: "Taunt: No Sweat!",
+        schema: 31660
+    },
+    2249: {
+        img: "taunt_tex_support",
+        eng: "Taunt: Tex Support",
+        schema: 31658
+    },
+    2250: {
+        img: "taunt_get_well_soon",
+        eng: "Taunt: Get Well Soon",
+        schema: 31659
     }
 }

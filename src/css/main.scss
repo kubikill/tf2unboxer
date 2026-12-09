@@ -827,11 +827,22 @@ img {
     z-index: 1;
 }
 
+#lootimgdiv #lootimg,
+#lootimgdiv #effectimg {
+    width: auto;
+    max-width: 100%;
+}
+
 #lootimgdiv img {
     display: block;
     height: 50%;
     width: 100%;
     object-fit: contain;
+}
+
+.effectimg {
+    mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent), linear-gradient(transparent, #000 10%, #000 90%, transparent);
+    mask-composite: intersect;
 }
 
 #loottextdiv {
@@ -1494,6 +1505,10 @@ div.visible {
     &.effectimg {
         top: 15%;
         height: 60%;
+        width: auto;
+        max-width: 100%;
+        right: 0;
+        margin: 0 auto;
     }
 }
 

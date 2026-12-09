@@ -1565,7 +1565,7 @@ export let dataEffects = {
         swe: "Fragmenterar om verkligheten"
     },
     131: {
-        img: "snowfalled",
+        img: "snowfallen",
         eng: "Snowfallen",
         rus: "Падающий снег",
         schema: 143,
@@ -3675,7 +3675,7 @@ export let dataEffects = {
         img: "frankencharged",
         eng: "Frankencharged",
         rus: "Франкеншторм",
-        schema: 353,
+        schema: 354,
         pol: "frankennaładowany",
         sch: "爆能怪人",
         bra: "Frankarregado",
@@ -3687,7 +3687,7 @@ export let dataEffects = {
         img: "undead_electricity",
         eng: "Undead Electricity",
         rus: "Энергия нежити",
-        schema: 354,
+        schema: 353,
         pol: "elektryczność nieumarłego",
         sch: "不死电流",
         bra: "Eletricidade morta-viva",
@@ -4263,56 +4263,165 @@ export let dataEffects = {
     359: {
         img: "flor_de_muerto",
         eng: "Flor de Muerto",
-        schema: 416
+        schema: 416,
+        pol: "kwiat umarłych",
+        sch: "亡灵之花",
+        bra: "Flor de los muertos",
+        rus: "Флор де Муэрто"
     },
     360: {
         img: "autumn_breeze",
         eng: "Autumn Breeze",
-        schema: 418
+        schema: 418,
+        pol: "jesienna bryza",
+        sch: "秋风吹拂",
+        bra: "Brisa de outono",
+        fre: "Brise automnale",
+        hun: "Őszi szellő",
+        swe: "Höstbris",
+        rus: "Осенний бриз"
     },
     361: {
         img: "spirit_swirl",
         eng: "Spirit Swirl",
-        schema: 419
+        schema: 419,
+        pol: "spirytualny wir",
+        sch: "幻灵漩涡",
+        bra: "Espiral espiritual",
+        fre: "Spirale fantomatique",
+        hun: "Lélekkavargás",
+        swe: "Andevirvel",
+        rus: "Вихрь привидений"
     },
     362: {
         img: "ghost_swirl",
         eng: "Ghost Swirl",
-        schema: 420
+        schema: 420,
+        pol: "duchowy wir",
+        sch: "魂灵漩涡",
+        bra: "Espiral fantasmagórica",
+        fre: "Tourbillon fantomatique",
+        hun: "Szellemkavargás",
+        swe: "Spökvirvel",
+        rus: "Вихрь призраков"
     },
     363: {
         img: "fable_feathers",
         eng: "Fable Feathers",
-        schema: 421
+        schema: 421,
+        pol: "bajkowe pióra",
+        sch: "寓言之羽",
+        bra: "Penas fabulosas",
+        fre: "Plumes féériques",
+        hun: "Mesés tollak",
+        swe: "Fabelfjädrar",
+        rus: "Перья преданий"
     },
     364: {
         img: "fable_quills",
         eng: "Fable Quills",
-        schema: 423
+        schema: 423,
+        pol: "bajkowe lotki",
+        sch: "无稽之羽",
+        bra: "Plumas fabulosas",
+        fre: "Plumes fabuleuses",
+        hun: "Mesés írótollak",
+        swe: "Fabelplymer",
+        rus: "Перья сказаний"
     },
     365: {
         img: "grudge_n_drudge",
         eng: "Grudge n' Drudge",
-        schema: 424
+        schema: 424,
+        pol: "żal i znój",
+        sch: "积怨劳苦",
+        bra: "Bolhas esqueléticas",
+        fre: "Rancœur et douleur",
+        hun: "Zsémbelés és robotolás",
+        swe: "Agg och knog",
+        rus: "Обида-панихида"
     },
     366: {
         img: "boil_n_toil",
         eng: "Boil n' Toil",
-        schema: 425
+        schema: 425,
+        pol: "wrzenie i ślęczenie",
+        sch: "沸腾奔波",
+        bra: "Bolhas cadavéricas",
+        fre: "Rogne et besogne",
+        hun: "Forrongás és gürcölés",
+        swe: "Slit och släp",
+        rus: "Варево-марево"
     },
     367: {
         img: "screaming_soul",
         eng: "Screaming Soul",
-        schema: 426
+        schema: 426,
+        pol: "krzycząca dusza",
+        sch: "尖叫鬼脸",
+        bra: "Alma gritante",
+        fre: "Âme vociférante",
+        hun: "Sikoltó lélek",
+        swe: "Skrikande själ",
+        rus: "Крик души"
     },
     368: {
         img: "screeching_soul",
         eng: "Screeching Soul",
-        schema: 427
+        schema: 427,
+        pol: "drąca dusza",
+        sch: "悲鸣鬼脸",
+        bra: "Alma estridente",
+        fre: "Âme stridente",
+        hun: "Rikácsoló lélek",
+        swe: "Vrålande själ",
+        rus: "Вой души"
     },
     369: {
         img: "shrieking_soul",
         eng: "Shrieking Soul",
-        schema: 428
+        schema: 428,
+        pol: "wrzeszcząca dusza",
+        sch: "嘶吼鬼脸",
+        bra: "Alma berrante",
+        fre: "Âme hurlante",
+        hun: "Visító lélek",
+        swe: "Skriande själ",
+        rus: "Визг души"
+    },
+    370: {
+        img: "celestial_aegis",
+        eng: "Celestial Aegis",
+        schema: 429
+    },
+    371: {
+        img: "celestial_dial",
+        eng: "Celestial Dial",
+        schema: 431
+    },
+    372: {
+        img: "celestial_gyre",
+        eng: "Celestial Gyre",
+        schema: 432
+    },
+    373: {
+        img: "company_gift",
+        eng: "Company Gift",
+        schema: 433
+    },
+    374: {
+        img: "fimbulwinter",
+        eng: "Fimbulwinter",
+        schema: 435
+    },
+    375: {
+        img: "gilded_snowflakes",
+        eng: "Gilded Snowflakes",
+        schema: 437
+    },
+    376: {
+        img: "blessed_snowflakes",
+        eng: "Blessed Snowflakes",
+        schema: 439
     }
 }

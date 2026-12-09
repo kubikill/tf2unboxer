@@ -706,7 +706,7 @@ export let dataCrates = {
     63: {
         img: "war_paint_civilian_grade_keyless_case",
         eng: "Decorated War Hero War Paint Civilian Grade Keyless Case",
-        rus: "Кейс c боевой краской гражданского класса «Герой войны» без ключа",
+        rus: "Боевая краска \"Герой войны\" Открытый кейс гражданского",
         pol: "Barwy wojenne bohatera wojennego Otwarty pojemnik stopnia cywil",
         sch: "功勋英雄 民用级无锁战绘箱",
         fre: "Peinture de guerre Decorated War Hero Caisse ouverte de niveau Civil",
@@ -719,7 +719,7 @@ export let dataCrates = {
     64: {
         img: "war_paint_civilian_grade_keyless_case",
         eng: "Contract Campaigner War Paint Civilian Grade Keyless Case",
-        rus: "Боевая краска «Контрактный активист» Открытый кейс наёмника",
+        rus: "Боевая краска \"Контрактный активист\" Открытый кейс гражданского",
         pol: "Barwy wojenne najemnika kontraktowego Otwarty pojemnik stopnia cywil",
         sch: "合同履行者 民用级无锁战绘箱",
         fre: "Peinture de guerre « Contract Campaigner » Caisse ouverte de niveau Civil",
@@ -1269,6 +1269,18 @@ export let dataCrates = {
     },
     111: {
         img: "haunted_hoard_case",
-        eng: "Haunted Hoard Case"
+        eng: "Haunted Hoard Case",
+        pol: "Pojemnik strasznych skarbów",
+        sch: "聚宝鬼盆石匣",
+        bra: "Caixa do Tesouro Assombrado",
+        fre: "Caisse du Trésor Tourmenté",
+        hun: "Kísérteties Kincs Táska",
+        rom: "Cutie Haunted Hoard",
+        swe: "Hemsökt hop-väska",
+        rus: "Кейс \"Душегубная добыча\""
+    },
+    112: {
+        img: "winter_2026_cosmetic_case",
+        eng: "Winter 2026 Cosmetic Case"
     }
 }

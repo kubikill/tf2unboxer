@@ -148,6 +148,7 @@ export const xmas22FX = [245, 246, 247, 248, 249, 250, 251];
 export const xmas23FX = [277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288];
 export const xmas24FX = [319, 320, 321, 322, 323, 324, 325, 326];
 export const xmas25FX = [341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351];
+export const xmas26FX = [370, 371, 372, 373, 374, 375, 376];
 const summer20FX = allGensFX.concat([134, 135, 136, 137, 138, 139, 140, 141, 142]);
 const summer21FX = allGensFX.concat([163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173]);
 const summer22FX = allGensFX.concat([205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232]);
@@ -158,7 +159,7 @@ export const summer26FX = [352, 353, 354, 355, 356, 357, 358];
 // Global bonus item list
 export const globalBonusItemArray = [24, 7, 74, 762, 763, "paint", "strangepart", 15, 767, 768, 769];
 // List of taunts used for unusualifiers
-export const unusualifierArray = [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 149, 920, 973, 974, 1033, 1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1699, 1700, 1701, 1702, 1703, 1704, 1705, 1706, 1763, 1764, 1765, 1766, 1767, 1788, 1789, 1790, 1854, 1855, 1856, 1857, 1858, 1882, 1883, 1884, 1920, 1921, 1922, 1923, 1924, 1925, 1955, 1956, 1957, 1958, 1982, 1983, 1984, 2008, 2009, 2010, 2011, 2034, 2035, 2036, 2037, 2073, 2074, 2075, 2099, 2100, 2101, 2102, 2130, 2131, 2132, 2156, 2157, 2158, 2193, 2194, 2195, 2196, 2220, 2221, 2222, 2223, 2224];
+export const unusualifierArray = [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 149, 920, 973, 974, 1033, 1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1699, 1700, 1701, 1702, 1703, 1704, 1705, 1706, 1763, 1764, 1765, 1766, 1767, 1788, 1789, 1790, 1854, 1855, 1856, 1857, 1858, 1882, 1883, 1884, 1920, 1921, 1922, 1923, 1924, 1925, 1955, 1956, 1957, 1958, 1982, 1983, 1984, 2008, 2009, 2010, 2011, 2034, 2035, 2036, 2037, 2073, 2074, 2075, 2099, 2100, 2101, 2102, 2130, 2131, 2132, 2156, 2157, 2158, 2193, 2194, 2195, 2196, 2220, 2221, 2222, 2223, 2224, 2248, 2249, 2250];
 // List of paints used for bonus items
 export const paintBonusArray = [8, 9, 16, 17, 37, 66, 105, 106, 107, 108, 109, 110, 112, 113, 114, 119, 125, 126, 127, 248, 249, 771, 820, 821, 822, 823, 824, 825, 826];
 // List of strange parts used for bonus items
@@ -211,6 +212,7 @@ halloweenModeCrateList.hw25 = halloweenModeCrateList.summer25.concat([163]);
 halloweenModeCrateList.xmas25 = halloweenModeCrateList.hw25.concat([164]);
 halloweenModeCrateList.summer26 = halloweenModeCrateList.xmas25.concat([165]);
 halloweenModeCrateList.hw26 = halloweenModeCrateList.summer26.concat([166]);
+halloweenModeCrateList.xmas26 = halloweenModeCrateList.hw26.concat([168]);
 
 // Crate array
 export let cA = [
@@ -382,10 +384,11 @@ export let cA = [
     new Crate({ id: 108, series: 150, schema: 5976, effects: xmas25FX.concat(allGensFX), note: 5, unusual: 2, autoChance: 1, bonus: true, exclusiveBonus: { loot: [972], chance: 4000 }, oneExclusiveBonus: true }), /* [165] */
     new Crate({ id: 109, series: 151, schema: 5978, effects: summer26FX.concat(allGensFX), note: 5, unusual: 2, autoChance: 1, bonus: true }), 
     new Crate({ id: 110, series: 152, schema: 5980, effects: weaponFX, note: 5, unusual: 2, autoChance: 1, bonus: true }),
-    new Crate({ id: 111, series: 153, schema: 5981, effects: hw26FX, note: 5, unusual: 2, autoChance: 1, bonus: true}),
+    new Crate({ id: 111, series: 153, schema: 5981, effects: hw26FX.concat(allGensFX), note: 5, unusual: 2, autoChance: 1, bonus: true}),
+    new Crate({ id: 112, series: 154, schema: 5986, effects: xmas26FX, note: 5, unusual: 2, autoChance: 1, bonus: true, exclusiveBonus: { loot: [972], chance: 4000 }, oneExclusiveBonus: true }),
 ];
 // This is the order the crates will show up in the menu
-export let crateOrder = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168];
+export let crateOrder = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169];
 // Define loot for each crate
 cA[0].loot = [
     new Item({ id: 1, quality: 1 }),
@@ -1755,7 +1758,7 @@ cA[105].loot = [
     new Item({ id: 1021, quality: 4, grade: 5 }),
     new Item({ id: 1022, quality: 4, grade: 5 }),
     new Item({ id: 1023, quality: 10, grade: 6 }),
-    new Item({ id: 1024, quality: 4, grade: 6 }),
+    new Item({ id: 1024, quality: 10, grade: 6 }),
 ];
 cA[106].loot = [
     new Item({ id: 1025, quality: 4, grade: 3 }),
@@ -1778,7 +1781,7 @@ cA[107].loot = [
     new Item({ id: 1039, quality: 4, grade: 3 }),
     new Item({ id: 1040, quality: 10, grade: 3 }),
     new Item({ id: 1041, quality: 4, grade: 3 }),
-    new Item({ id: 1042, quality: 4, grade: 4 }),
+    new Item({ id: 1042, quality: 10, grade: 4 }),
     new Item({ id: 1043, quality: 4, grade: 4 }),
     new Item({ id: 1044, quality: 10, grade: 4 }),
     new Item({ id: 1045, quality: 4, grade: 4 }),
@@ -2123,7 +2126,7 @@ cA[125].loot = [
     new Item({ id: 1339, quality: 4, grade: 4 }),
     new Item({ id: 1340, quality: 10, grade: 5 }),
     new Item({ id: 1341, quality: 4, grade: 5 }),
-    new Item({ id: 1342, quality: 10, grade: 5 }),
+    new Item({ id: 1342, quality: 4, grade: 5 }),
     new Item({ id: 1343, quality: 10, grade: 6 }),
 ];
 cA[126].loot = [
@@ -2976,7 +2979,7 @@ cA[152].loot = [ // halloween 2022 cosmetic case
     new Item({ id: 1821, quality: 4, grade: 3 }),
     new Item({ id: 1822, quality: 10, grade: 3 }),
     new Item({ id: 1823, quality: 10, grade: 3 }),
-    new Item({ id: 1824, quality: 4, grade: 3 }),
+    new Item({ id: 1824, quality: 10, grade: 3 }),
     new Item({ id: 1825, quality: 4, grade: 3 }),
     new Item({ id: 1826, quality: 10, grade: 4 }),
     new Item({ id: 1827, quality: 4, grade: 4 }),
@@ -3087,7 +3090,7 @@ cA[157].loot = [ // halloween 2023 cosmetic case
     new Item({ id: 1941, quality: 4, grade: 4 }),
     new Item({ id: 1942, quality: 4, grade: 4 }),
     new Item({ id: 1943, quality: 4, grade: 4 }),
-    new Item({ id: 1944, quality: 10, grade: 5 }),
+    new Item({ id: 1944, quality: 4, grade: 5 }),
     new Item({ id: 1945, quality: 4, grade: 5 }),
     new Item({ id: 1946, quality: 4, grade: 5 }),
     new Item({ id: 1947, quality: 10, grade: 5 }),
@@ -3345,4 +3348,29 @@ cA[168].loot = [ // halloween 2026 cosmetic case
     new Item({ id: 2217, quality: 4, grade: 5 }),
     new Item({ id: 2218, quality: 10, grade: 5 }),
     new Item({ id: 2219, quality: 10, grade: 6 }),
+];
+cA[169].loot = [ // winter 2026 cosmetic case
+    new Item({ id: 2225, quality: 10, grade: 3 }),
+    new Item({ id: 2226, quality: 4, grade: 3 }),
+    new Item({ id: 2227, quality: 4, grade: 3 }),
+    new Item({ id: 2228, quality: 10, grade: 3 }),
+    new Item({ id: 2229, quality: 10, grade: 3 }),
+    new Item({ id: 2230, quality: 4, grade: 3 }),
+    new Item({ id: 2231, quality: 4, grade: 3 }),
+    new Item({ id: 2232, quality: 4, grade: 3 }),
+    new Item({ id: 2233, quality: 4, grade: 3 }),
+    new Item({ id: 2234, quality: 4, grade: 3 }),
+    new Item({ id: 2235, quality: 4, grade: 4 }),
+    new Item({ id: 2236, quality: 10, grade: 4 }),
+    new Item({ id: 2237, quality: 4, grade: 4 }),
+    new Item({ id: 2238, quality: 10, grade: 4 }),
+    new Item({ id: 2239, quality: 4, grade: 4 }),
+    new Item({ id: 2240, quality: 4, grade: 4 }),
+    new Item({ id: 2241, quality: 10, grade: 4 }),
+    new Item({ id: 2242, quality: 4, grade: 4 }),
+    new Item({ id: 2243, quality: 4, grade: 5 }),
+    new Item({ id: 2244, quality: 4, grade: 5 }),
+    new Item({ id: 2245, quality: 4, grade: 5 }),
+    new Item({ id: 2246, quality: 4, grade: 5 }),
+    new Item({ id: 2247, quality: 10, grade: 6 }),
 ];
