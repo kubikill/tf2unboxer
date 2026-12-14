@@ -354,7 +354,7 @@ function unbox() { // This function handles the unboxing itself: which item is u
         itemEffect = 0;
         if (itemQuality.includes("unusual")) {
             let effectsArray;
-            if (!["none", null, undefined].includes(save.options.halloweenMode) && halloweenModeCrateList[save.options.halloweenMode].includes(currentCrate)) {
+            if (halloweenModeCrateList[save.options.halloweenMode]?.includes(currentCrate)) {
                 switch (save.options.halloweenMode) {
                     case "hw11":
                         effectsArray = hw11FX;

@@ -1281,6 +1281,8 @@ export let dataCrates = {
     },
     112: {
         img: "winter_2026_cosmetic_case",
-        eng: "Winter 2026 Cosmetic Case"
+        eng: "Winter 2026 Cosmetic Case",
+        sch: "2026 冬季饰品箱",
+        hun: "Tél 2026 Díszítő Táska"
     }
 }

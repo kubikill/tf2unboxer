@@ -4392,36 +4392,43 @@ export let dataEffects = {
     370: {
         img: "celestial_aegis",
         eng: "Celestial Aegis",
-        schema: 429
+        schema: 429,
+        hun: "Mennyei oltalom"
     },
     371: {
         img: "celestial_dial",
         eng: "Celestial Dial",
-        schema: 431
+        schema: 431,
+        hun: "Mennyei tárcsa"
     },
     372: {
         img: "celestial_gyre",
         eng: "Celestial Gyre",
-        schema: 432
+        schema: 432,
+        hun: "Mennyei körforgás"
     },
     373: {
         img: "company_gift",
         eng: "Company Gift",
-        schema: 433
+        schema: 433,
+        hun: "Céges ajándék"
     },
     374: {
         img: "fimbulwinter",
         eng: "Fimbulwinter",
-        schema: 435
+        schema: 435,
+        hun: "Fimbulvinter"
     },
     375: {
         img: "gilded_snowflakes",
         eng: "Gilded Snowflakes",
-        schema: 437
+        schema: 437,
+        hun: "Aranyozott hópihék"
     },
     376: {
         img: "blessed_snowflakes",
         eng: "Blessed Snowflakes",
-        schema: 439
+        schema: 439,
+        hun: "Áldott hópihék"
     }
 }

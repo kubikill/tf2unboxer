@@ -2669,7 +2669,7 @@ export let dataItems = {
     },
     224: {
         img: "spy_cicle",
-        eng: "The Spy-cicle",
+        eng: "The Spy-Cicle",
         rus: "Сосулька",
         pol: "Zamrożony agent",
         sch: "神奇的冰锥",
@@ -3281,7 +3281,7 @@ export let dataItems = {
     },
     275: {
         img: "hat_with_no_name",
-        eng: "The Hat With No Name",
+        eng: "The Hat with No Name",
         rus: "Шляпа без имени",
         pol: "Kapelusz bez imienia",
         sch: "无名之帽",
@@ -4168,7 +4168,7 @@ export let dataItems = {
     },
     349: {
         img: "festive_ubersaw",
-        eng: "The Festive Ubersaw",
+        eng: "The Festive Übersaw",
         rus: "Праздничная Убер-пила",
         pol: "Świąteczna Überpiła",
         sch: "节日过载充能锯",
@@ -10064,7 +10064,7 @@ export let dataItems = {
     },
     842: {
         img: "claws_and_infect",
-        eng: "The Claws And Infect",
+        eng: "The Claws and Infect",
         rus: "Заразные когти",
         pol: "Splugawione szpony",
         sch: "感染之爪",
@@ -11294,7 +11294,7 @@ export let dataItems = {
     },
     944: {
         img: "clubsy_the_seal",
-        eng: "Clubsy The Seal",
+        eng: "Clubsy the Seal",
         rus: "Тюлень Дубинушка",
         pol: "Foczka Buławka",
         sch: "海豹棒棒",
@@ -20299,7 +20299,7 @@ export let dataItems = {
     },
     1684: {
         img: "the_round_a_bout",
-        eng: "The Round-A-Bout",
+        eng: "The Round-a-Bout",
         rus: "Карусель",
         schema: 31174,
         pol: "Karnawałowa karuzela",
@@ -20801,7 +20801,7 @@ export let dataItems = {
     },
     1725: {
         img: "beanie_the_all_gnawing",
-        eng: "Beanie The All-Gnawing",
+        eng: "Beanie the All-Gnawing",
         rus: "Всепоглощающая шапка",
         schema: 31212,
         pol: "Wszechjedzące beanie",
@@ -22355,7 +22355,7 @@ export let dataItems = {
     },
     1858: {
         img: "taunt_the_scaredycat",
-        eng: "Taunt: The Scaredy-cat!",
+        eng: "Taunt: The Scaredy-Cat!",
         rus: "Насмешка: Трусишка!",
         schema: 31288,
         bra: "Provocação: Que Susto!",
@@ -26703,131 +26703,182 @@ export let dataItems = {
     2225: {
         img: "quacks_rags",
         eng: "Quack's Rags",
-        schema: 31682
+        schema: 31682,
+        hun: "Kuruzslókendő"
     },
     2226: {
         img: "snitchs_stitches",
         eng: "Snitch's Stitches",
-        schema: 31681
+        schema: 31681,
+        hun: "Spicligúnya"
     },
     2227: {
         img: "bomber_commander",
         eng: "Bomber Commander",
-        schema: 31679
+        schema: 31679,
+        sch: "轰炸机指挥官",
+        hun: "Bombázóparancsnok"
     },
     2228: {
         img: "patriots_legacy",
         eng: "Patriots Legacy",
-        schema: 31678
+        schema: 31678,
+        sch: "爱国者的遗产",
+        hun: "Hazafiak Öröksége"
     },
     2229: {
         img: "gridiron_gunner",
         eng: "Gridiron Gunner",
-        schema: 31675
+        schema: 31675,
+        sch: "橄榄球炮手",
+        hun: "Pályacsatár"
     },
     2230: {
         img: "tundra_trousers",
         eng: "Tundra Trousers",
-        schema: 31674
+        schema: 31674,
+        sch: "苔原长裤",
+        hun: "Tundranadrág"
     },
     2231: {
         img: "snowstorm_scorcher",
         eng: "Snowstorm Scorcher",
-        schema: 31668
+        schema: 31668,
+        sch: "狂热暴风雪",
+        hun: "Hóvihar-perzselő"
     },
     2232: {
         img: "lumberslacks",
         eng: "Lumberslacks",
-        schema: 31667
+        schema: 31667,
+        sch: "伐木吊带裤",
+        hun: "Favágónadrág"
     },
     2233: {
         img: "level_two_insulation",
         eng: "Level Two Insulation",
-        schema: 31665
+        schema: 31665,
+        sch: "二级隔热外套",
+        hun: "Kettes Szintű Szigetelés"
     },
     2234: {
         img: "jolly_jacket",
         eng: "Jolly Jacket",
-        schema: 31662
+        schema: 31662,
+        sch: "欢乐夹克",
+        hun: "Karácsonyi Kabát"
     },
     2235: {
         img: "the_butcher",
         eng: "The Butcher",
-        schema: 31683
+        schema: 31683,
+        hun: "Mészáros"
     },
     2236: {
         img: "nimble_runagate",
         eng: "Nimble Runagate",
-        schema: 31680
+        schema: 31680,
+        hun: "Fürge Renegát"
     },
     2237: {
         img: "boston_blitz_kit",
         eng: "Boston Blitz Kit",
-        schema: 31677
+        schema: 31677,
+        hun: "Bostoni Rohamkészlet"
     },
     2238: {
         img: "frosty_frontliner",
         eng: "Frosty Frontliner",
-        schema: 31672
+        schema: 31672,
+        sch: "雪地先锋军",
+        hun: "Fagyos Frontharcos"
     },
     2239: {
         img: "frostbiters",
         eng: "Frostbiters",
-        schema: 31669
+        schema: 31669,
+        sch: "寒霜行者",
+        hun: "Fagytaposók"
     },
     2240: {
         img: "woodsman",
         eng: "Woodsman",
-        schema: 31666
+        schema: 31666,
+        sch: "樵夫",
+        hun: "Erdőjáró"
     },
     2241: {
         img: "enginear_warmers",
         eng: "Enginear Warmers",
-        schema: 31664
+        schema: 31664,
+        sch: "耳程师保暖帽",
+        hun: "Mérnökmelegítő"
     },
     2242: {
         img: "chimney_kickers",
         eng: "Chimney Kickers",
-        schema: 31663
+        schema: 31663,
+        sch: "烟囱大皮靴",
+        hun: "Kéményrugdosók"
     },
     2243: {
         img: "heartburn",
         eng: "Heartburn",
-        schema: 31670
+        schema: 31670,
+        sch: "烈火烧心",
+        hun: "Gyomorégés"
     },
     2244: {
         img: "the_super_baller",
         eng: "The Super Baller",
-        schema: 31676
+        schema: 31676,
+        sch: "超级球手",
+        hun: "Csúcsjátékos"
     },
     2245: {
         img: "permafrost_parka",
         eng: "Permafrost Parka",
-        schema: 31673
+        schema: 31673,
+        sch: "冻土御寒服",
+        hun: "Permafroszt Parka",
+        rus: "Промёрзлая парка"
     },
     2246: {
         img: "knights_oath",
         eng: "Knight's Oath",
-        schema: 31671
+        schema: 31671,
+        sch: "铁骑誓约",
+        bra: "Juramento do Cavaleiro",
+        hun: "Lovageskü",
+        rus: "Клятва рыцаря"
     },
     2247: {
         img: "captain_kringle",
         eng: "Captain Kringle",
-        schema: 31661
+        schema: 31661,
+        sch: "圣诞上尉",
+        hun: "Télapó Kapitány"
     },
     2248: {
         img: "taunt_no_sweat",
         eng: "Taunt: No Sweat!",
-        schema: 31660
+        schema: 31660,
+        sch: "嘲讽：真没劲！",
+        hun: "Beszólás: Nem nagy dolog!",
+        rus: "Насмешка: Проще простого!"
     },
     2249: {
         img: "taunt_tex_support",
         eng: "Taunt: Tex Support",
-        schema: 31658
+        schema: 31658,
+        sch: "嘲讽：技术支持",
+        hun: "Beszólás: Tex-nikai támogatás"
     },
     2250: {
         img: "taunt_get_well_soon",
         eng: "Taunt: Get Well Soon",
-        schema: 31659
+        schema: 31659,
+        sch: "嘲讽：早日康复",
+        hun: "Beszólás: Jobbulást!"
     }
 }

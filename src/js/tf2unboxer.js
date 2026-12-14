@@ -684,7 +684,7 @@ function updateUnusualStats(array, upd) {
     }
 
     if (array[0] === 770) {
-        itemName = getString("item", 770).replace("#ITEM#", getString("item", array[1])).replace('The ', '');
+        itemName = getString("item", 770).replace("#ITEM#", getString("item", array[1]));
         img1 = `<img src="./images/item/${getImg("item", 770)}" alt="" loading="lazy">`;
         img2 = `<img class="unusualifierimg" src="./images/item/${getImg("item", array[1])}" alt="" loading="lazy">`;
     } else {
@@ -1615,7 +1615,7 @@ function generateLootList() {
 function generateEffectList() {
     let html = [];
     let effectsArray;
-    if (!["none", null, undefined].includes(save.options.halloweenMode) && halloweenModeCrateList[save.options.halloweenMode].includes(currentCrate)) {
+    if (halloweenModeCrateList[save.options.halloweenMode]?.includes(currentCrate)) {
         switch (save.options.halloweenMode) {
             case "hw11":
                 effectsArray = hw11FX;
@@ -1773,11 +1773,9 @@ function generateSteamMarketUrl(arg) {
         steamUrlItemName = steamUrlItemName.replace('The ', '');
     } else if (arg.item == 770) {
         steamUrlItemName = steamUrlItemName.replace("#ITEM#", getEngString("item", arg.kitItem));
-        steamUrlItemName = steamUrlItemName.replace('The ', '');
     }
     if (arg.quality.includes("unusual")) {
-        steamUrlItemName = "Unusual " + steamUrlItemName;
-        steamUrlItemName = steamUrlItemName.replace('The ', '');
+        steamUrlItemName = "Unusual " + steamUrlItemName.replace(/^The /, "");
     }
     if (arg.quality.includes("haunted")) {
         steamUrlItemName = "Haunted " + steamUrlItemName;
@@ -1793,12 +1791,17 @@ function generateSteamMarketUrl(arg) {
     return encodeURI(`https://steamcommunity.com/market/listings/440/${steamUrlItemName}`);
 }
 
+const bptfKeepThe = [108, 109, 825];
+
 function generateBackpackTfUrl(arg) {
     let bpItemName = '';
     if (arg.crate) {
         bpItemName = `${getEngString("crate", arg.crate)}`;
     } else {
         bpItemName = `${getEngString("item", arg.item).replace("| ", "")}`;
+        if (!bptfKeepThe.includes(Number(arg.item))) {
+            bpItemName = bpItemName.replace(/^The /, "");
+        }
     }
 
     if (arg.item == 770) {
@@ -2319,7 +2322,7 @@ function unbox() { // This function handles the unboxing itself: which item is u
     itemEffect = 0;
     if (itemQuality.includes("unusual")) {
         let effectsArray;
-        if (!["none", null, undefined].includes(save.options.halloweenMode) && halloweenModeCrateList[save.options.halloweenMode].includes(currentCrate)) {
+        if (halloweenModeCrateList[save.options.halloweenMode]?.includes(currentCrate)) {
             switch (save.options.halloweenMode) {
                 case "hw11":
                     effectsArray = hw11FX;
